@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1198,
+  "structure": "umbrella",
+  "slug": "ipswichretainingwalls-109",
+  "project": "retaining-wall-construction-ipswich-materials-compared-3d0167c8",
+  "parent_t1_ref": "ipswichretainingwalls-154",
+  "node_role": "feeder",
+  "money_target": "ipswichretainingwalls.com",
+  "primary_kw": "retaining wall construction ipswich materials compared",
+  "intended_url": "http://retaining-wall-construction-ipswich-materials-compared-3d0167c8.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "cf1b54c02a7e3c44",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/ipswichretainingwalls-154/",
+      "anchor": "the retaining wall construction ipswich overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
